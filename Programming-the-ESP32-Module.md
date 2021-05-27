@@ -2,17 +2,17 @@ For the TCD to operate, you must compile the software, and program the ESP32 dev
 
 First, download the repository. This can be done by [downloading the Zip file, and extracting](https://github.com/CircuitSetup/Time-Circuits-Display/archive/refs/heads/master.zip) or [opening in Github Desktop](x-github-client://openRepo/https://github.com/CircuitSetup/Time-Circuits-Display)
 
-### If using the Arduino IDE:
+## If using the Arduino IDE:
 1. Navigate to the /Software/src folder
 2. Open timecircuits.ino
 3. If you don't already have the ESP32 Arduino framework installed, go to _Tools > Board > Boards Manager_, then search for _ESP32_, and install the latest version by Espressif Systems
 4. Go to _Tools > Manage Libraries_
 5. Search and install the following libraries:
-> OneButton
-> ESP8266Audio
-> RTClib (Adafruit)
-> Keypad (Mark Stanley, Alexander Brevig)
-> [Keypad_I2C from this repository](https://github.com/joeyoung/arduino_keypads/tree/master/Keypad_I2C) - you will need to download Keypad_I2C.cpp & .h and put them in a folder under _C:\Users\_user_\Documents\Arduino\libraries\Keypad_I2C\_
+  - OneButton
+  - ESP8266Audio
+  - RTClib (Adafruit)
+  - Keypad (Mark Stanley, Alexander Brevig)
+  - [Keypad_I2C from this repository](https://github.com/joeyoung/arduino_keypads/tree/master/Keypad_I2C) - you will need to download Keypad_I2C.cpp & .h and put them in a folder under _C:\Users\_user_\Documents\Arduino\libraries\Keypad_I2C\_
 
 #### Compiling and uploading
 1. Make sure _ESP32 Dev Module_ is selected under _Tools > Board_
@@ -24,7 +24,7 @@ For this you will need the ESP32 Sketch Data upload tool. [There is a great tuto
 
 Once you have it installed, go to _Tools > ESP32 Sketch Data Upload_, and the sounds in the Data folder of the repository will be uploaded to the ESP32
 
-### If using PlatformIO
+## If using PlatformIO:
 1. Make sure you have the Espressif 32 platform installed - Go to _PIO Home > Platforms_, and search for _Espressif 32_ - install it if necessary
 2. Open platformio.ini under /Software/src
 3. Make sure your ESP32 Dev Module is connected to your computer via USB
