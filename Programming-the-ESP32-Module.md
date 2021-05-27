@@ -12,7 +12,7 @@ First, download the repository. This can be done by [downloading the Zip file, a
   - ESP8266Audio
   - RTClib (Adafruit)
   - Keypad (Mark Stanley, Alexander Brevig)
-  - [Keypad_I2C from this repository](https://github.com/joeyoung/arduino_keypads/tree/master/Keypad_I2C) - you will need to download Keypad_I2C.cpp & .h and put them in a folder under _C:\Users\_user_\Documents\Arduino\libraries\Keypad_I2C\_
+  - [Keypad_I2C from this repository](https://github.com/joeyoung/arduino_keypads/tree/master/Keypad_I2C) - you will need to download Keypad_I2C.cpp & .h and put them in a folder under _C:\Users\ -user-\Documents\Arduino\libraries\Keypad_I2C\_
 
 #### Compiling and uploading
 1. Make sure _ESP32 Dev Module_ is selected under _Tools > Board_
