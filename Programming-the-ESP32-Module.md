@@ -1,0 +1,39 @@
+For the TCD to operate, you must compile the software, and program the ESP32 dev module. You can use you own or the one that comes in the kit. If you're familiar with the Arduino IDE or PlatformIO, this process is fairly simple.
+
+First, download the repository. This can be done by [downloading the Zip file, and extracting](https://github.com/CircuitSetup/Time-Circuits-Display/archive/refs/heads/master.zip) or [opening in Github Desktop](x-github-client://openRepo/https://github.com/CircuitSetup/Time-Circuits-Display)
+
+### If using the Arduino IDE:
+1. Navigate to the /Software/src folder
+2. Open timecircuits.ino
+3. If you don't already have the ESP32 Arduino framework installed, go to _Tools > Board > Boards Manager_, then search for _ESP32_, and install the latest version by Espressif Systems
+4. Go to _Tools > Manage Libraries_
+5. Search and install the following libraries:
+> OneButton
+> ESP8266Audio
+> RTClib (Adafruit)
+> Keypad (Mark Stanley, Alexander Brevig)
+> [Keypad_I2C from this repository](https://github.com/joeyoung/arduino_keypads/tree/master/Keypad_I2C) - you will need to download Keypad_I2C.cpp & .h and put them in a folder under _C:\Users\_user_\Documents\Arduino\libraries\Keypad_I2C\_
+
+#### Compiling and uploading
+1. Make sure _ESP32 Dev Module_ is selected under _Tools > Board_
+2. Connect the ESP32 to your computer via USB cable, and make sure the correct COM port is selected under _Tools > Port_
+3. Click the upload arrow in the upper left to compile and upload the software
+
+#### Uploading the sounds
+For this you will need the ESP32 Sketch Data upload tool. [There is a great tutorial on how to install this here.](https://randomnerdtutorials.com/install-esp32-filesystem-uploader-arduino-ide/)
+
+Once you have it installed, go to _Tools > ESP32 Sketch Data Upload_, and the sounds in the Data folder of the repository will be uploaded to the ESP32
+
+### If using PlatformIO
+1. Make sure you have the Espressif 32 platform installed - Go to _PIO Home > Platforms_, and search for _Espressif 32_ - install it if necessary
+2. Open platformio.ini under /Software/src
+3. Make sure your ESP32 Dev Module is connected to your computer via USB
+4. Change _upload_port =_ to the COM port of the ESP32, if needed
+5. Compile and upload the software by clicking the right arrow in the bottom PlatformIO menu, or _General > Upload_ from the left PlatformIO menu
+
+If you get any compile errors, make sure that the proper library dependencies are loaded by referencing what is listed in the platformio.ini and going to _PIO Home > Libraries_
+
+#### Uploading the sounds
+1. Click on the PlatformIO icon in the left menu
+2. Under _Platform_, click on _Upload Filesystem Image_
+3. The sound files will upload to the ESP32
