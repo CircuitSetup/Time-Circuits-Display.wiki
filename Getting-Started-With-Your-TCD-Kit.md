@@ -35,5 +35,5 @@ Assembly of the CircuitSetup Time Circuits Display kit is fairly straight forwar
 _There are [various methods of smoothing 3d printed parts](https://www.instructables.com/How-to-Smooth-PLA-3D-Prints/), but the following is for the old fashioned fill/sand/paint method._
 * [Wet sandpaper](https://amzn.to/3ubGum9)
 * [Wood filler](https://amzn.to/3viW3tB) and/or [Filler/primer](https://amzn.to/3fdRH1h)
-* [Hammered spray paint](https://amzn.to/2QRBZji) for the display faceplates
+* [Antique Pewter Hammered spray paint](https://amzn.to/2QRBZji) for the display faceplates
 * [Aluminum spray paint](https://amzn.to/3hOLlqZ) for the enclosures
