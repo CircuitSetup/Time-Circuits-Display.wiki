@@ -10,6 +10,7 @@ Painting is optional since the 3d printed parts kit is printed in a fine layer h
 ![TCD Main Enclosure Sanding](https://raw.githubusercontent.com/CircuitSetup/Time-Circuits-Display/master/Images/resize/enclosure_sanding2.jpg)
 
 _If you printed your main enclosure in 2 pieces, make sure you glue it, and use filler on the top_
+
 4. After the initial coat of filler is dry, sand with 600 grit sandpaper again, if needed, and then 800 or 1000 grit. 
 5. Use the filler again to smooth out any additional crevices - then sand again.
 
