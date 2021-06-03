@@ -6,6 +6,7 @@ There are several methods to smooth and paint 3d printed parts. We would recomme
 3. After the initial sand, apply filler with a plastic spatula fill in printing lines on the parts. Even though the parts are printed in a fine layer height, it's still a good idea to user filler if you want a smooth finish.
 ![TCD Enclosure Sanding](https://raw.githubusercontent.com/CircuitSetup/Time-Circuits-Display/master/Images/resize/enclosure_sanding.jpg)
 ![TCD Main Enclosure Sanding](https://raw.githubusercontent.com/CircuitSetup/Time-Circuits-Display/master/Images/resize/enclosure_sanding2.jpg)
+
 _If you printed your main enclosure in 2 pieces, make sure you glue it, and use filler on the top_
 4. After the initial coat of filler is dry, sand with 600 grit sandpaper again, if needed, and then 800 or 1000 grit. 
 5. Use the filler again to smooth out any additional crevices - then sand again.
