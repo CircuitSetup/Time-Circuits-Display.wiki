@@ -15,4 +15,4 @@ The [display faceplates](https://github.com/CircuitSetup/Time-Circuits-Display/b
 2. Carefully peel the backing off of the sticker and align them, one corner first, just over their respective display. 
 3. Repeat for each of the 3 displays
 
-## Backing Gels
+## Faceplate Gels
