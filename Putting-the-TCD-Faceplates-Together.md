@@ -12,4 +12,7 @@ The [display faceplates](https://github.com/CircuitSetup/Time-Circuits-Display/b
 
 ## TCD Stickers
 1. Very carefully cut along the white lines surrounding the words so that the white lines are not part of the sticker. It helps to use some kind of straight edge if using an X-acto knife. 
-2. Carefully peel the backing off of the sticker and align them, one corner first, over their  
+2. Carefully peel the backing off of the sticker and align them, one corner first, just over their respective display. 
+3. Repeat for each of the 3 displays
+
+## Backing Gels
