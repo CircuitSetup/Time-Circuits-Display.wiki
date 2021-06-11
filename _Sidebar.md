@@ -1,3 +1,0 @@
-[Getting Started With Your TCD Kit](https://github.com/CircuitSetup/Time-Circuits-Display/wiki/Getting-Started-With-Your-TCD-Kit)
-[Programming the ESP32 Module](https://github.com/CircuitSetup/Time-Circuits-Display/wiki/Programming-the-ESP32-Module)
-[Prepping the 3d Printed Parts for Painting (optional)](https://github.com/CircuitSetup/Time-Circuits-Display/wiki/Prepping-the-3d-Printed-Parts-for-Painting-(optional))
