@@ -9,3 +9,10 @@
 ## Wiring
 1. Attach the included wires like the above picture
 1. The Last Time Departed display gets the longest wire that is routed to the control board in the key pad (not pictured)
+
+## Speaker
+1. The speaker is housed in the Last Time Departed enclosure. 
+1. Secure it with 4 screws
+1. Route the wire down through the hole on the right and plug it into the control board
+
+![TCD Speaker](https://raw.githubusercontent.com/CircuitSetup/Time-Circuits-Display/master/Images/resize/tcd_speaker.jpg)
