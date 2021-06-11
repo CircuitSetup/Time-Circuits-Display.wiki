@@ -10,6 +10,7 @@ The [display faceplates](https://github.com/CircuitSetup/Time-Circuits-Display/b
 4. Faceplate Gels
 5. [Thin double sided tape](https://amzn.to/3yyUc5X)
 6. 3mm or 1/8 drill bit
+7. Cordless drill
 
 ## TCD Stickers
 1. Very carefully cut along the white lines surrounding the words so that the white lines are not part of the sticker. It helps to use some kind of straight edge if using an X-acto knife. 
@@ -17,3 +18,21 @@ The [display faceplates](https://github.com/CircuitSetup/Time-Circuits-Display/b
 3. Repeat for each of the 3 displays
 
 ## Faceplate Gels
+Red = Destination Time
+Green = Present Time
+Yellow = Last Time Departed
+
+1. Peel the protective plastic off of both sides of the gels
+1. Turn over the faceplates and put a strip of double sided tape on the top and bottom
+1. Center the gel on the faceplate and press firmly to secure them to the faceplate
+1. Repeat for each faceplate
+
+## Cutting Holes for AM/PM and Hour/Min LEDs
+1. Get out your 3mm or 1/8 drill bit and cordless drill
+1. From the front of the faceplate, carefully drill a hole in the gel so each of the 4 LEDs can poke through
+
+## Securing Faceplates to the Enclosures
+1. Get out the double sided tape again and put a strip on the top and bottom of the gels
+2. Line up the LED holes
+3. Press firmly to secure the faceplates to the enclosures
+4. Repeat for each faceplate/enclosure
