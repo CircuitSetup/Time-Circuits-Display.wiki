@@ -31,6 +31,7 @@ Assembly of the CircuitSetup Time Circuits Display kit is fairly straight forwar
 * [X-Acto Knife](https://amzn.to/2REnks5) or sharp scissors to cut out [faceplate sticker labels](https://github.com/CircuitSetup/Time-Circuits-Display/blob/master/Hardware/TCD_STICKERS.pdf)
 * [Flush cutters like these](https://amzn.to/3yA2bzS) to take keypad apart
 * 3mm or 1/8" drill bit to cut holes for the 4 AM/PM & Hour/Min LEDs in the display gels 
+* Cordless drill
 * [Arduino IDE](https://www.arduino.cc/en/software) or [PlatformIO](https://platformio.org/platformio-ide) to flash the ESP32 for the control board (either can be used, but the Arduino IDE may be easier if you are new to flashing MCUs) 
 
 **If painting 3d printed parts:**
