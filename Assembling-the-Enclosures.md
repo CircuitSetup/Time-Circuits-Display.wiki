@@ -12,6 +12,7 @@
 1. Repeat for the Present Time and Last Time Departed enclosures\
 
 ![TCD Right](https://raw.githubusercontent.com/CircuitSetup/Time-Circuits-Display/master/Images/resize/tcd_right.jpg)
+_Enclosures should be assembled after painting, but before faceplates and display PCBs are installed_
 
 ## Keypad Body
 1. The keypad is secured to the Last Time Departed enclosure with 3 screws
