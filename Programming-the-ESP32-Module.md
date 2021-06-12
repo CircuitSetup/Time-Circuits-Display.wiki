@@ -2,8 +2,6 @@ For the TCD to operate, you must compile the software, and program the ESP32 dev
 
 **First, download the repository. This can be done by [downloading the Zip file, and extracting](https://github.com/CircuitSetup/Time-Circuits-Display/archive/refs/heads/master.zip) or [opening in Github Desktop](x-github-client://openRepo/https://github.com/CircuitSetup/Time-Circuits-Display)**
 
-**To program the ESP32 that comes with the kit, you must hold down the IO0 (right button) on the module while "____....____" is displayed in the upload window.**
-
 ## If using the Arduino IDE:
 1. Navigate to the /Software/src folder
 2. Open timecircuits.ino
@@ -22,6 +20,8 @@ For the TCD to operate, you must compile the software, and program the ESP32 dev
 2. Connect the ESP32 to your computer via USB cable, and make sure the correct COM port is selected under _Tools > Port_
 3. Click the upload arrow in the upper left to compile and upload the software
 
+**To program the ESP32 that comes with the kit, you must hold down the IO0 (right button) on the module while "____....____" is displayed in the upload window.**
+
 #### Uploading the sounds
 For this you will need the ESP32 Sketch Data upload tool. [There is a great tutorial on how to install this here.](https://randomnerdtutorials.com/install-esp32-filesystem-uploader-arduino-ide/)
 
@@ -33,6 +33,8 @@ Once you have it installed, go to _Tools > ESP32 Sketch Data Upload_, and the so
 3. Make sure your ESP32 Dev Module is connected to your computer via USB
 4. Change _upload_port =_ to the COM port of the ESP32, if needed
 5. Compile and upload the software by clicking the right arrow in the bottom PlatformIO menu, or _General > Upload_ from the left PlatformIO menu
+
+**To program the ESP32 that comes with the kit, you must hold down the IO0 (right button) on the module while "____....____" is displayed in the upload window.**
 
 If you get any compile errors, make sure that the proper library dependencies are loaded by referencing what is listed in the platformio.ini and going to _PIO Home > Libraries_
 
