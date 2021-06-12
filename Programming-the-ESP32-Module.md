@@ -11,6 +11,7 @@ For the TCD to operate, you must compile the software, and program the ESP32 dev
   - OneButton
   - ESP8266Audio
   - RTClib (Adafruit)
+  - WifiManager
   - Keypad (Mark Stanley, Alexander Brevig)
   - [Keypad_I2C from this repository](https://github.com/joeyoung/arduino_keypads/tree/master/Keypad_I2C) - you will need to download Keypad_I2C.cpp & .h and put them in a folder under _C:\Users\ -user-\Documents\Arduino\libraries\Keypad_I2C\_
 
