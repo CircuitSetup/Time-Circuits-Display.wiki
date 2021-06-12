@@ -2,6 +2,8 @@ For the TCD to operate, you must compile the software, and program the ESP32 dev
 
 **First, download the repository. This can be done by [downloading the Zip file, and extracting](https://github.com/CircuitSetup/Time-Circuits-Display/archive/refs/heads/master.zip) or [opening in Github Desktop](x-github-client://openRepo/https://github.com/CircuitSetup/Time-Circuits-Display)**
 
+**To program the ESP32 that comes with the kit, you must hold down the IO0 (right button) on the module while "____....____" is displayed in the upload window.**
+
 ## If using the Arduino IDE:
 1. Navigate to the /Software/src folder
 2. Open timecircuits.ino
