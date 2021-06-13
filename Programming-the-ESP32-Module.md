@@ -12,12 +12,12 @@ For the TCD to operate, you must compile the software, and program the ESP32 dev
    1. Go to _Tools > Board > Boards Manager_, then search for _ESP32_, and install the latest version by Espressif Systems
 1. Go to _Tools > Manage Libraries_
 1. Search and install the following libraries:
-  1. [OneButton](https://github.com/mathertel/OneButton)
-  1. [ESP8266Audio](https://github.com/earlephilhower/ESP8266Audio)
-  1. [RTClib (Adafruit)](https://github.com/adafruit/RTClib)
-  1. [WifiManager (tzapu, tablatronix - not the alpha version, at least v0.16)](https://github.com/tzapu/WiFiManager)
-  1. [Keypad (Mark Stanley, Alexander Brevig)](https://github.com/Chris--A/Keypad)
-  1. [Keypad_I2C from this repository](https://github.com/joeyoung/arduino_keypads/tree/master/Keypad_I2C) - you will need to download Keypad_I2C.cpp & .h and put them in a folder under _C:\Users\-user-\Documents\Arduino\libraries\Keypad_I2C\_
+   1. [OneButton](https://github.com/mathertel/OneButton)
+   1. [ESP8266Audio](https://github.com/earlephilhower/ESP8266Audio)
+   1. [RTClib (Adafruit)](https://github.com/adafruit/RTClib)
+   1. [WifiManager (tzapu, tablatronix - not the alpha version, at least v0.16)](https://github.com/tzapu/WiFiManager)
+   1. [Keypad (Mark Stanley, Alexander Brevig)](https://github.com/Chris--A/Keypad)
+   1. [Keypad_I2C from this repository](https://github.com/joeyoung/arduino_keypads/tree/master/Keypad_I2C) - you will need to download Keypad_I2C.cpp & .h and put them in a folder under _C:\Users\-user-\Documents\Arduino\libraries\Keypad_I2C\_
 
 #### Compiling and uploading
 1. Make sure _ESP32 Dev Module_ is selected under _Tools > Board_
