@@ -6,14 +6,17 @@ For the TCD to operate, you must compile the software, and program the ESP32 dev
 1. Navigate to the /Software/src folder
 1. Open timecircuits.ino 
 1. You will be asked to create a folder - click yes, then _Sketch > Show Sketch Folder_, and copy the other files from _Software/src_ into _Software/src/timecircuits/_
-1. If you don't already have the ESP32 Arduino framework installed, go to _Tools > Board > Boards Manager_, then search for _ESP32_, and install the latest version by Espressif Systems
+1. If you don't already have the [ESP32 Arduino framework](https://github.com/espressif/arduino-esp32) installed:
+   1. Go to _File > Preferences_ 
+   1. Add the URL _https://dl.espressif.com/dl/package_esp32_dev_index.json_ to _Additional Boards Manager URLs_
+   1. Go to _Tools > Board > Boards Manager_, then search for _ESP32_, and install the latest version by Espressif Systems
 1. Go to _Tools > Manage Libraries_
 1. Search and install the following libraries:
   - [OneButton](https://github.com/mathertel/OneButton)
   - [ESP8266Audio](https://github.com/earlephilhower/ESP8266Audio)
   - [RTClib (Adafruit)](https://github.com/adafruit/RTClib)
-  - [WifiManager (not the alpha version - at least v0.16)](https://github.com/tzapu/WiFiManager)
-  - Keypad (Mark Stanley, Alexander Brevig)
+  - [WifiManager (tzapu, tablatronix - not the alpha version, at least v0.16)](https://github.com/tzapu/WiFiManager)
+  - [Keypad (Mark Stanley, Alexander Brevig)](https://github.com/Chris--A/Keypad)
   - [Keypad_I2C from this repository](https://github.com/joeyoung/arduino_keypads/tree/master/Keypad_I2C) - you will need to download Keypad_I2C.cpp & .h and put them in a folder under _C:\Users\ -user-\Documents\Arduino\libraries\Keypad_I2C\_
 
 #### Compiling and uploading
