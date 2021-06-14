@@ -8,8 +8,10 @@
 
 ## Display Enclosures
 1. Carefully line up the holes for the Destination Time enclosure and the outer enclosure
-1. Secure with 4 screws - do not over tighten! 
+1. Secure with 4 screws - **do not over tighten!**
 1. Repeat for the Present Time and Last Time Departed enclosures
+
+ _The outer enclosure is meant to have larger screw holes than the display enclosures so that the display enclosures are tight up against the outer enclosure. Kits come pre-drilled. If you print them yourself you may need to drill the outer hole enclosure screw holes to 2.5mm and the display enclosures to 2mm_
 
 ![TCD Right](https://raw.githubusercontent.com/CircuitSetup/Time-Circuits-Display/master/Images/resize/tcd_right.jpg)
 
