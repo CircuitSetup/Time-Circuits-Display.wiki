@@ -9,7 +9,7 @@
 ## Display Enclosures
 1. Carefully line up the holes for the Destination Time enclosure and the outer enclosure
 1. Secure with 4 screws - do not over tighten! 
-1. Repeat for the Present Time and Last Time Departed enclosures\
+1. Repeat for the Present Time and Last Time Departed enclosures
 
 ![TCD Right](https://raw.githubusercontent.com/CircuitSetup/Time-Circuits-Display/master/Images/resize/tcd_right.jpg)
 
