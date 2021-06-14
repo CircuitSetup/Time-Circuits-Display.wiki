@@ -1,0 +1,22 @@
+## Connecting to Your WiFi Network
+1. Turn on the TCD by connecting it to usb power
+1. On a mobile device, connect to the _TCD-AP_ wifi network
+1. In a browser, navigate to **192.168.4.1**
+1. From here you can enter your WiFi network credentials
+
+After the TCD connects to your WiFi network, it will be given a new IP address by your router. You can access the web interface later to change settings by going to this IP.
+
+## Setting the Present Time
+This can be done in 1 of 2 ways:
+1. Manually setting the Present Time through the settings menu
+1. Connecting to your wifi network and getting time through an NTP server - this is done automatically on start up if it is connected to a network and can reach the assigned NTP server. 
+
+## TCD Settings
+The TCD has a number of settings that can be changed. Some are still being worked on in the software. They can be accessed by holding down the enter button on the keypad, or through the web interface. They are:
+1. Setting the Present Time and Last Time Departed (this can currently only be done through NTP, or by putting in the Destination Time via the keypad)
+1. NTP Time Server (web interface only)
+1. Time Zone (web interface only)
+1. Brightness per display (currently not implemented)
+1. Turning the beep sound on an off ([beep sound is currently not implemented](https://github.com/CircuitSetup/Time-Circuits-Display/issues/3))
+1. Play music from the SD card ([currently not implemented](https://github.com/CircuitSetup/Time-Circuits-Display/issues/4))
+
