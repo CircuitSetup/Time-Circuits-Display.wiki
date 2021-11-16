@@ -1,4 +1,8 @@
-There are several methods to smooth and paint 3d printed parts. We would recommend the traditional fill/sand/paint method. It is straight forward and doesn't involve any harsh chemicals. There are links to the recommended paint and materials in the [What You'll Need section](https://github.com/CircuitSetup/Time-Circuits-Display/wiki/Getting-Started-With-Your-TCD-Kit#what-youll-need)
+There are several methods to smooth and paint 3d printed parts. 
+
+For PLA printed parts, we would recommend the traditional fill/sand/paint method. It is straight-forward and doesn't involve any harsh chemicals. There are links to the recommended paint and materials in the [What You'll Need section](https://github.com/CircuitSetup/Time-Circuits-Display/wiki/Getting-Started-With-Your-TCD-Kit#what-youll-need)
+
+For ASA printed parts, you can use acetone to smooth the surface. It can be rubbed on a small amount at a time, or the parts suspended over it for several hours in a sealed container. Heating the acetone in a container will speed up the process, but be sure not to expose the parts for too long or they will deform. It will only take about 10 min. **Make sure to do this in a well ventilated area. **
 
 Painting is optional since the 3d printed parts kit is printed in a fine layer height, and to the correct colors. However, painting will give your display a better overall appearance.
 
