@@ -31,12 +31,14 @@ For this you will need the ESP32 Sketch Data upload tool. [There is a great tuto
 
 Once you have it installed, go to _Tools > ESP32 Sketch Data Upload_, and the sounds in the Data folder of the repository will be uploaded to the ESP32
 
-## If using PlatformIO:
-1. Make sure you have the Espressif 32 platform installed - Go to _PIO Home > Platforms_, and search for _Espressif 32_ - install it if necessary
-2. Open platformio.ini under /Software/src
-3. Make sure your ESP32 Dev Module is connected to your computer via USB
-4. Change _upload_port =_ to the COM port of the ESP32, if needed
-5. Compile and upload the software by clicking the right arrow in the bottom PlatformIO menu, or _General > Upload_ from the left PlatformIO menu
+## If using PlatformIO/Visual Studio:
+1. Install [Visual Studio Code](https://code.visualstudio.com/) if you haven't already.
+1. Install the [PlatformIO IDE extension](https://marketplace.visualstudio.com/items?itemName=platformio.platformio-ide)
+1. Make sure you have the Espressif 32 platform installed - Go to _PIO Home (House icon in the lower left blue toolbar) > Platforms_, and search for _Espressif 32_ - install it if necessary
+1. Open platformio.ini under /Software/src - this should open the project in PlatformIO
+1. Make sure your ESP32 Dev Module is connected to your computer via USB
+1. Change _upload_port =_ to the COM port of the ESP32, if needed
+1. Compile and upload the software by clicking the right arrow in the bottom PlatformIO menu, or _General > Upload_ from the left PlatformIO menu
 
 **To program the ESP32 that comes with the kit, you must hold down the IO0 (right button) on the module while "____....____" is displayed in the upload window.**
 
