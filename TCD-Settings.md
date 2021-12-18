@@ -15,8 +15,9 @@ This can be done in 1 of 2 ways:
 The TCD has a number of settings that can be changed. Some are still being worked on in the software. They can be accessed by holding down the enter button on the keypad, or through the web interface. They are:
 1. Setting the Present Time and Last Time Departed (this can currently only be done through NTP, or by putting in the Destination Time via the keypad)
 1. NTP Time Server (web interface only)
-1. Time Zone (web interface only)
-1. Brightness per display (currently not implemented)
+1. GMT Offset/Time Zone (web interface only)
+1. Time auto rotate - this sets the duration between rotating Destination & Last Time Departed times from the movie (1-5 = 5-60min, so 1 = 5min, 2 = 10min 3 = 15min, 4 = 30min, 5 = 60min), or turning the rotation off all together (0). 
+1. Brightness per display 
 1. Turning the beep sound on an off ([beep sound is currently not implemented](https://github.com/CircuitSetup/Time-Circuits-Display/issues/3))
 1. Play music from the SD card ([currently not implemented](https://github.com/CircuitSetup/Time-Circuits-Display/issues/4))
 
