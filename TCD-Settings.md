@@ -8,8 +8,8 @@ After the TCD connects to your WiFi network, it will be given a new IP address b
 
 ## Setting the Present Time
 This can be done in 1 of 2 ways:
-1. Manually setting the Present Time through the settings menu
-1. Connecting to your wifi network and getting time through an NTP server - this is done automatically on start up if it is connected to a network and can reach the assigned NTP server. 
+1. Putting in the Destination Time via keypad, then time traveling to that time by holding down 0 on the keypad
+1. Connecting to your wifi network and getting time through an NTP server - this is done automatically on start up if it is connected to a network and can reach the assigned NTP server via the internet. 
 
 ## TCD Settings
 The TCD has a number of settings that can be changed. Some are still being worked on in the software. They can be accessed by holding down the enter button on the keypad, or through the web interface. They are:
