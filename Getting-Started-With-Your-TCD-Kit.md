@@ -32,7 +32,8 @@ Assembly of the CircuitSetup Time Circuits Display kit is fairly straight forwar
 * [Flush cutters like these](https://amzn.to/3yA2bzS) to take keypad apart
 * 3mm or 1/8" drill bit to cut holes for the 4 AM/PM & Hour/Min LEDs in the display gels 
 * Cordless drill
-* [Arduino IDE](https://www.arduino.cc/en/software) or [PlatformIO](https://platformio.org/platformio-ide) to flash the ESP32 for the control board (either can be used, but the Arduino IDE may be easier if you are new to flashing MCUs) 
+* [Arduino IDE](https://www.arduino.cc/en/software) or [PlatformIO](https://platformio.org/platformio-ide) to flash the ESP32 for the control board (either can be used, but the Arduino IDE may be easier if you are new to flashing MCUs)
+* A power supply with at least 1000mA output. The TCD can be powered by desktop computer USB, or something like a phone charger with a Micro USB to USB cable. It can also has an on board power supply via the green connector that can accept DC power between 6-20V.
 
 **If painting 3d printed parts:**
 _There are [various methods of smoothing 3d printed parts](https://www.instructables.com/How-to-Smooth-PLA-3D-Prints/), but the following is for the old fashioned fill/sand/paint method._
