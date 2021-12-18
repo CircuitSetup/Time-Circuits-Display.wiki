@@ -5,7 +5,7 @@
 * [Assembling the Enclosures](https://github.com/CircuitSetup/Time-Circuits-Display/wiki/Assembling-the-Enclosures)
 * [Assembling the Keypad & Control Board](https://github.com/CircuitSetup/Time-Circuits-Display/wiki/Assembling-the-Keypad-&-Control-Board)
 * [Putting the TCD Faceplates Together](https://github.com/CircuitSetup/Time-Circuits-Display/wiki/Putting-the-TCD-Faceplates-Together)
-
+* [Powering the TCD](https://github.com/CircuitSetup/Time-Circuits-Display/wiki/Powering-the-TCD)
 ***
 
 * [TCD Settings](https://github.com/CircuitSetup/Time-Circuits-Display/wiki/TCD-Settings)
