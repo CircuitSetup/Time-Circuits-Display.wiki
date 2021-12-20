@@ -8,4 +8,4 @@
 * [Powering the TCD](https://github.com/CircuitSetup/Time-Circuits-Display/wiki/Powering-the-TCD)
 ***
 
-* [TCD Settings](https://github.com/CircuitSetup/Time-Circuits-Display/wiki/TCD-Settings)
+* [WiFi Connection & TCD Settings](https://github.com/CircuitSetup/Time-Circuits-Display/wiki/TCD-Settings)
