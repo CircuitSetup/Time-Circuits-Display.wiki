@@ -18,9 +18,9 @@ The [display faceplates](https://github.com/CircuitSetup/Time-Circuits-Display/b
 3. Repeat for each of the 3 displays
 
 ## Faceplate Gels
-Red = Destination Time
-Green = Present Time
-Yellow = Last Time Departed
+* Red = Destination Time
+* Green = Present Time
+* Yellow = Last Time Departed
 
 1. Peel the protective plastic off of both sides of the gels
 1. Turn over the faceplates and put a strip of double sided tape on the top and bottom
@@ -29,10 +29,10 @@ Yellow = Last Time Departed
 
 ## Cutting Holes for AM/PM and Hour/Min LEDs
 1. Get out your 3mm or 1/8 drill bit and cordless drill
-1. From the front of the faceplate, carefully drill a hole in the gel so each of the 4 LEDs can poke through
+1. From the front of the faceplate, carefully drill a hole in the gel so each of the 4 LEDs can poke through (if you cut the hole of the faceplate a little, that is okay)
 
 ## Securing Faceplates to the Enclosures
-1. Get out the double sided tape again and put a strip on the top and bottom of the gels
+1. Use the double sided tape again and put a strip on the top and bottom of the gels
 2. Line up the LED holes
 3. Press firmly to secure the faceplates to the enclosures
 4. Repeat for each faceplate/enclosure
