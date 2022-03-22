@@ -1,5 +1,5 @@
 ## Connecting to Your WiFi Network
-1. Turn on the TCD by connecting it to usb power ((/CircuitSetup/Time-Circuits-Display/wiki/Powering-the-TCD)[see details on power options here])
+1. Turn on the TCD by connecting it to usb power ([see details on power options here](https://github.com/CircuitSetup/Time-Circuits-Display/wiki/Powering-the-TCD))
 1. On a mobile device, connect to the _TCD-AP_ wifi network
 1. Make sure that your device stays connected to the TCD - some devices will try to automatically switch to a mobile network that has internet connectivity
 1. In a browser, navigate to **192.168.4.1**
