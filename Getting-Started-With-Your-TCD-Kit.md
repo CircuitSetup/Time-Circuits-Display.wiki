@@ -3,14 +3,12 @@ Assembly of the CircuitSetup Time Circuits Display kit is fairly straight forwar
 
 **Your kit should have come with the following:**
 * 3x Displays in (Red, Green, Yellow)
-* Gels for displays (Red/Orange, Green, Yellow)
+* Gels for displays (Red, Green, Yellow)
 * Mounting hardware (41x screws for display enclosure to outer enclosure, display PCB to enclosures, speaker mount, keypad mount, 4x small screws for keypad PCB to bezel mount)
 * Connection wiring (3x 4p JST-XH for display I2C, 1 7p JST-XH for keypad)
-* ESP32 powered control board
-* ESP32 dev board 
+* ESP32 powered control board w/ programmed ESP32
 * TRW style number keypad
 * Square LED lenses (2x white, 1x red/amber/green)
-* RTC battery
 * Small 4ohm 3W speaker
 * Display time label stickers
 
