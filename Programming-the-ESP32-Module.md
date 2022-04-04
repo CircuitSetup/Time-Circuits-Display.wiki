@@ -1,3 +1,4 @@
+**As of 10/1/21, the ESP32 comes programmed with the control board**
 For the TCD to operate, you must compile the software, and program the ESP32 dev module. You can use you own or the one that comes in the kit. If you're familiar with the Arduino IDE or PlatformIO, this process is fairly simple.
 
 **First, download the repository. This can be done by [downloading the Zip file, and extracting](https://github.com/CircuitSetup/Time-Circuits-Display/archive/refs/heads/master.zip) or [opening in Github Desktop](x-github-client://openRepo/https://github.com/CircuitSetup/Time-Circuits-Display)**
