@@ -6,7 +6,7 @@ The [display faceplates](https://github.com/CircuitSetup/Time-Circuits-Display/b
 ## What You'll Need
 1. [Display Faceplates](https://github.com/CircuitSetup/Time-Circuits-Display/blob/master/Hardware/3d%20Files/display_faceplate.stl)
 2. [X-Acto knife](https://amzn.to/2REnks5) or sharp scissors
-3. [TCD Stickers](https://github.com/CircuitSetup/Time-Circuits-Display/blob/master/Hardware/TCD_STICKERS.pdf)
+3. [TCD Stickers](https://github.com/CircuitSetup/Time-Circuits-Display/blob/master/Hardware/TCD_STICKERS_v2.pdf)
 4. Faceplate Gels
 5. [Thin double sided tape](https://amzn.to/3yyUc5X)
 6. 3mm or 1/8 drill bit
