@@ -1,4 +1,4 @@
-The [display faceplates](https://github.com/CircuitSetup/Time-Circuits-Display/blob/master/Hardware/3d%20Files/display_faceplate.stl) go on the front of the [display enclosures](https://github.com/CircuitSetup/Time-Circuits-Display/blob/master/Hardware/3d%20Files/present_dest_enclosure.stl).
+The [display faceplates](https://github.com/CircuitSetup/Time-Circuits-Display/blob/master/Hardware/3d%20Files/display_faceplate.stl) mount to the front of the display enclosures.
 
 # Assembling the TCD Faceplates
 ![TCD Faceplates](https://raw.githubusercontent.com/CircuitSetup/Time-Circuits-Display/master/Images/resize/tcd_faceplates.jpg)
