@@ -4,6 +4,7 @@ The TCD can be powered one of two ways:
 
 For either case, **the power supply must output at least 1000mA.** If you are seeing issues with the TCD not turning on, or restarting, you probably need a higher output power supply.
 
+**If you are experiencing problems with the TCD starting up or restarting, try turning down the volume with the knob on the back of the control board. Turn it towards you to turn down the volume.**
 ### For micro USB
 You can use either:
 * Desktop computer USB port
