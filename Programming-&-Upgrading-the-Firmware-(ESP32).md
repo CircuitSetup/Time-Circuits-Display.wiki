@@ -48,5 +48,21 @@ If you get any compile errors, make sure that the proper library dependencies ar
 
 #### Uploading the sounds
 1. Click on the PlatformIO icon in the left menu
-2. Under _Platform_, click on _Upload Filesystem Image_
-3. The sound files will upload to the ESP32
+1. Under _Platform_, click on _Upload Filesystem Image_
+1. The sound files will upload to the ESP32
+
+### Upgrading from v1.0
+1. Download the latest .bin file available in the repository
+1. Open the web config portal by entering the IP address of the TCD in a web browser. If the TCD is not connected to WiFi, [see the instructions here](https://github.com/CircuitSetup/Time-Circuits-Display/wiki/WiFi-Connection-&-TCD-Settings#connecting-to-your-wifi-network).
+1. Go to "Update"
+1. Select the .bin file downloaded in the first step
+1. Click "Update" to load the new firmware
+
+#### Loading new sound files
+1. Copy all the files in the "data" folder to the root folder of a fresh FAT32 formatted SD card, 
+1. Insert this card into the device
+1. Install them through the keypad menu or the web settings interface
+1. For the keypad menu - hold down the enter button, then press it until you reach "INSTALL AUDIO FILES"
+For the web config portal - it will show an "Audio file installation" option at the bottom of the "Setup" page Write "COPY" into the empty text field, and click on "Save". 
+Note that the exact and complete contents of the data folder must be found on the SD card during boot for these menu items to appear
+1. The device will then copy all the default audio files from the SD to its internal flash file system. The SD can (and should) be removed afterwards.
