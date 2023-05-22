@@ -24,18 +24,23 @@ Clicking this (and saying "yes" in the confirmation dialog) erases the WiFi conf
 #### Basic settings
 
 #### &#9654; Make time travels persistent
-See [here](#persistent--non-persistent-time-travels)
+See [here](https://github.com/CircuitSetup/Time-Circuits-Display#persistent--non-persistent-time-travels)
 
 #### &#9654; Alarm base is real present time
-Selects whether the alarm, sound-on-the-hour and night-mode schedules are based on real, actual present time, or "present" time as displayed (eg after a time travel).
+Selects whether the alarm and sound-on-the-hour are based on real, actual present time, or "present" time as displayed (eg after a time travel).
+
+Note that the night mode schedules and the Reminder are always based on actual present time.
 
 #### &#9654; Play intro
 Selects whether the animated "Back to the Future" intro should be played upon power-up.
 
 #### &#9654; 24-hour clock mode
 Selects 24-hour clock mode, ie hours go from 0 to 23, "AM" and "PM" are permanently dark.
-#### &#9654; Time-cycling interval
 
+#### &#9654; Default beep mode
+Selects the power-up ["beep"](#beep-on-the-second) mode. "Auto: xx secs" enables the beep for xx seconds after entering a destination time, after triggering a time travel, and upon (real or fake) power-on. Can be changed at any time by typing 000 (off), 001 (on), 002 (Auto 30secs) or 003 (Auto 60secs) followed by ENTER.
+
+#### &#9654; Time-cycling interval
 In "decorative" mode the device cycles through a list of pre-programmed, movie-accurate *destination* and *last time departed* times. This mode is enabled by setting the "Time-cycling Interval" to anything but "off". The device will cycle through named list every 5th, 10th, 15th, 30th or 60th minute, and thereby change the displays. Set the interval to "off" to disable "decorative" mode. See [here](#time-cycling)
 
 ### Network & time synchronization settings
@@ -51,6 +56,11 @@ Number of times the firmware tries to reconnect to a WiFi network, before fallin
 #### &#9654; WiFi connection timeout
 Number of seconds before a timeout occurs when connecting to a WiFi network. When a timeout happens, another attempt is made (see immediately above), and if all attempts fail, the device falls back to AP-mode. See [here](#short-summary-of-first-steps)
 
+#### &#9654; Periodic reconnection attempts
+Selects whether periodic re-connection attempts (between 12am and 6am) should be made after a failure to connect to a configured WiFi network.
+
+In typical home setups with 24/7 WiFi, this option hardly matters. However, if you have connected your clock to your WiFi network, but move it between environments (eg home and car) on a regular basis, uncheck this to keep the clock from searching for your configured WiFi network unnecessarily. 
+
 #### &#9654; WiFi power save timer
 See [here](#wifi-power-saving-features)
 
@@ -63,47 +73,47 @@ The time zone of the place where the device is operated. Has to be in POSIX form
 #### &#9654; NTP Server
 Name of your preferred NTP (network time protocol) server for time synchronization. Leave this empty to disable NTP.
 
+### World Clock mode
+
+#### &#9654; Time zone for Destination Time display
+The time zone for the red display in [World Clock mode](#world-clock-mode). Default: unset. Needs to be in [Posix](https://github.com/nayarsystems/posix_tz_db/blob/master/zones.csv) format.
+
+#### &#9654; Time zone for Last Time Dep. display
+The time zone for the yellow display in [World Clock mode](#world-clock-mode). Default: unset. Needs to be in [Posix](https://github.com/nayarsystems/posix_tz_db/blob/master/zones.csv) format.
+
+#### &#9654; City/location name
+For each World Clock time zones, a city or location name can be configured. For example "SYDNEY" or "LORD HOWE". This name will be shown every few seconds alternately with time.
+
 #### &#9654; Use GPS as time source
 If a [GPS receiver](#gps-receiver) is connected, this selects whether GPS time is used for time synchronization.
-
-### Display preferences
-
-#### &#9654; Destination Time display brightness
-Selects the brightness of the *destination time* display. Ranges from 0 (darkest) to 15 (brightest).
-
-#### &#9654; Present Time display brightness
-Selects the brightness of the *present time* display. Ranges from 0 (darkest) to 15 (brightest).
-
-#### &#9654; Last Time Dep. display brightness
-Selects the brightness of the *last time departed* display. Ranges from 0 (darkest) to 15 (brightest).
 
 ### Night-mode
 #### &#9654; Destination time off in night mode
 
 Selects whether the *destination time* display is dimmed or switched of in night mode.
+
 #### &#9654; Present time off in night mode
-
 Selects whether the *present time* display is dimmed or switched of in night mode.
+
 #### &#9654; Last time dep. off in night mode
-
 Selects whether the *last time departed* display is dimmed or switched of in night mode.
+
 #### &#9654; Scheduled night-mode
-
 Enables or disables schedules night mode, as configured by the following options. See [here](#night-mode)
+
 #### &#9654; Schedule
-
 Selects a schedule for night-mode. See [here](#night-mode)
+
 #### &#9654; Daily night-mode start hour
-
 If "Daily" is chosen in the "Schedule"-drop-down, enter night-mode start hour here.
+
 #### &#9654; Daily night-mode end hour
-
 If "Daily" is chosen in the "Schedule"-drop-down, enter night-mode end hour here.
+
 #### &#9654; Use light sensor
-
 Select whether to use a light sensor's data to enable night-mode. See [here](#night-mode).
-#### &#9654; Light (lux) threshold
 
+#### &#9654; Light (lux) threshold
 If the light sensor reports a number of lux below or equal to this value, night-mode is activated. See [here](#night-mode).
 
 ### Temperature/humidity sensor settings
@@ -142,16 +152,19 @@ Selects whether temperature as received from a suitable sensor is displayed on t
 #### &#9654; Temperature brightness
 Brightness of speedo display when displaying temperature.
 
+#### &#9654; Temperature off in night mode
+Selects whether the temperature display is dimmed or switched of in night mode.
+
 ### External switches/buttons
 
 #### &#9654; Use fake power switch
-Check this if you want to use a fake power switch. See [here](#fake-power-switch)
+Check this if you want to use a fake power switch. See [here](https://github.com/CircuitSetup/Time-Circuits-Display/wiki/Controlling-Other-Props-&-Fake-Power-Switch#fake-power-switch-io13)
 
 #### &#9654; External time travel button: Delay
-Selects a delay (in milliseconds) from when pressing the external time travel button until the time travel sequence starts. See [here](#external-time-travel-trigger)
+Selects a delay (in milliseconds) from when pressing the external time travel button until the time travel sequence starts. See [here](https://github.com/CircuitSetup/Time-Circuits-Display/wiki/Controlling-Other-Props-&-Fake-Power-Switch#external-time-travel-trigger-io14)
 
 #### &#9654; Play complete time travel sequence
-For externally triggered time travels, this selects if the entire sequence (including acceleration, if a speedo is available) should be played, or the only the short re-entry sequence. See [here](#external-time-travel-trigger)
+For externally triggered time travels, this selects if the entire sequence (including acceleration, if a speedo is available) should be played, or the only the short re-entry sequence. See [here](https://github.com/CircuitSetup/Time-Circuits-Display/wiki/Controlling-Other-Props-&-Fake-Power-Switch#external-time-travel-trigger-io14)
 
 ### Settings for other peripherals
 
@@ -160,6 +173,20 @@ This selects whether a GPIO pin is activated upon a time-travel in order to cont
 
 #### &#9654; Play time travel sounds
 If other props are connected, they might bring their own time travel sound effects. In this case, you can uncheck this to disable the Time Circuit's own time travel sounds. Note that this only covers sounds played during time travel, not other sound effects.
+
+### Home Assistant / MQTT settings
+
+#### &#9654; Use Home Assistant (MQTT 3.1.1)
+If checked, the TCD will connect to the broker (if configured) and send and receive messages via [MQTT](#home-assistant--mqtt)
+
+#### &#9654; Broker IP[:port] or domain[:port]
+The broker server address. Can be a domain (eg. "myhome.me") or an IP address (eg "192.168.1.5"). The default port is 1883. If different port is to be used, it can be specified after the domain/IP and a colon ":", for example: "192.168.1.5:1884". Specifiying the IP address is preferred over a domain since the DNS call adds to the network overhead. Note that ".local" (MDNS) domains are not supported.
+
+#### &#9654; User[:Password]
+The username (and optionally the password) to be used when connecting to the broker. Can be left empty if the broker accepts anonymous logins.
+
+#### &#9654; Topic to subscribe to
+A topic the TCD subscribes to in order to display messages on the *Destination Time" display.
 
 ### Music Player settings
 
