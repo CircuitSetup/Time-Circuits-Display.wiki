@@ -15,7 +15,7 @@ This reboots the clock. No confirmation dialog is displayed.
 This leads to the firmware update page. You can select a locally stored firmware image file to upload (such as the ones published here in the install/ folder).
 
 #### &#9654; Erase WiFi Config
-Clicking this (and saying "yes" in the confirmation dialog) erases the WiFi configuration (WiFi network and password) and reboots the device; it will restart in "access point" mode. See [here](#short-summary-of-first-steps).
+Clicking this (and saying "yes" in the confirmation dialog) erases the WiFi configuration (WiFi network and password) and reboots the device; it will restart in "access point" mode. See [here](https://github.com/CircuitSetup/Time-Circuits-Display#short-summary-of-first-steps).
 
 ---
 
@@ -38,10 +38,10 @@ Selects whether the animated "Back to the Future" intro should be played upon po
 Selects 24-hour clock mode, ie hours go from 0 to 23, "AM" and "PM" are permanently dark.
 
 #### &#9654; Default beep mode
-Selects the power-up ["beep"](#beep-on-the-second) mode. "Auto: xx secs" enables the beep for xx seconds after entering a destination time, after triggering a time travel, and upon (real or fake) power-on. Can be changed at any time by typing 000 (off), 001 (on), 002 (Auto 30secs) or 003 (Auto 60secs) followed by ENTER.
+Selects the power-up ["beep"](https://github.com/CircuitSetup/Time-Circuits-Display#beep-on-the-second) mode. "Auto: xx secs" enables the beep for xx seconds after entering a destination time, after triggering a time travel, and upon (real or fake) power-on. Can be changed at any time by typing 000 (off), 001 (on), 002 (Auto 30secs) or 003 (Auto 60secs) followed by ENTER.
 
 #### &#9654; Time-cycling interval
-In "decorative" mode the device cycles through a list of pre-programmed, movie-accurate *destination* and *last time departed* times. This mode is enabled by setting the "Time-cycling Interval" to anything but "off". The device will cycle through named list every 5th, 10th, 15th, 30th or 60th minute, and thereby change the displays. Set the interval to "off" to disable "decorative" mode. See [here](#time-cycling)
+In "decorative" mode the device cycles through a list of pre-programmed, movie-accurate *destination* and *last time departed* times. This mode is enabled by setting the "Time-cycling Interval" to anything but "off". The device will cycle through named list every 5th, 10th, 15th, 30th or 60th minute, and thereby change the displays. Set the interval to "off" to disable "decorative" mode. See [here](https://github.com/CircuitSetup/Time-Circuits-Display#time-cycling)
 
 ### Network & time synchronization settings
 
@@ -51,10 +51,10 @@ The device's hostname in the WiFi network. Defaults to 'timecircuits'. This also
 If you have more than one clock in your local network, please give them unique hostnames.
 
 #### &#9654; WiFi connection attempts
-Number of times the firmware tries to reconnect to a WiFi network, before falling back to AP-mode. See [here](#short-summary-of-first-steps)
+Number of times the firmware tries to reconnect to a WiFi network, before falling back to AP-mode. See [here](https://github.com/CircuitSetup/Time-Circuits-Display#short-summary-of-first-steps)
 
 #### &#9654; WiFi connection timeout
-Number of seconds before a timeout occurs when connecting to a WiFi network. When a timeout happens, another attempt is made (see immediately above), and if all attempts fail, the device falls back to AP-mode. See [here](#short-summary-of-first-steps)
+Number of seconds before a timeout occurs when connecting to a WiFi network. When a timeout happens, another attempt is made (see immediately above), and if all attempts fail, the device falls back to AP-mode. See [here](https://github.com/CircuitSetup/Time-Circuits-Display#short-summary-of-first-steps)
 
 #### &#9654; Periodic reconnection attempts
 Selects whether periodic re-connection attempts (between 12am and 6am) should be made after a failure to connect to a configured WiFi network.
@@ -62,10 +62,10 @@ Selects whether periodic re-connection attempts (between 12am and 6am) should be
 In typical home setups with 24/7 WiFi, this option hardly matters. However, if you have connected your clock to your WiFi network, but move it between environments (eg home and car) on a regular basis, uncheck this to keep the clock from searching for your configured WiFi network unnecessarily. 
 
 #### &#9654; WiFi power save timer
-See [here](#wifi-power-saving-features)
+See [here](https://github.com/CircuitSetup/Time-Circuits-Display#wifi-power-saving-features)
 
 #### &#9654; WiFi power save timer (AP-mode)
-See [here](#wifi-power-saving-features)
+See [here](https://github.com/CircuitSetup/Time-Circuits-Display#wifi-power-saving-features)
 
 #### &#9654; Time zone
 The time zone of the place where the device is operated. Has to be in POSIX format. Needs to be set in order to use NTP or GPS, and for DST (daylight saving). Defaults to UTC0. See [here](https://github.com/nayarsystems/posix_tz_db/blob/master/zones.csv) or [here](https://github.com/realA10001986/Time-Circuits-Display/blob/main/timeszones.csv) for a list of valid time zones.
@@ -76,16 +76,16 @@ Name of your preferred NTP (network time protocol) server for time synchronizati
 ### World Clock mode
 
 #### &#9654; Time zone for Destination Time display
-The time zone for the red display in [World Clock mode](#world-clock-mode). Default: unset. Needs to be in [Posix](https://github.com/nayarsystems/posix_tz_db/blob/master/zones.csv) format.
+The time zone for the red display in [World Clock mode](https://github.com/CircuitSetup/Time-Circuits-Display#world-clock-mode). Default: unset. Needs to be in [Posix](https://github.com/nayarsystems/posix_tz_db/blob/master/zones.csv) format.
 
 #### &#9654; Time zone for Last Time Dep. display
-The time zone for the yellow display in [World Clock mode](#world-clock-mode). Default: unset. Needs to be in [Posix](https://github.com/nayarsystems/posix_tz_db/blob/master/zones.csv) format.
+The time zone for the yellow display in [World Clock mode](https://github.com/CircuitSetup/Time-Circuits-Display#world-clock-mode). Default: unset. Needs to be in [Posix](https://github.com/nayarsystems/posix_tz_db/blob/master/zones.csv) format.
 
 #### &#9654; City/location name
 For each World Clock time zones, a city or location name can be configured. For example "SYDNEY" or "LORD HOWE". This name will be shown every few seconds alternately with time.
 
 #### &#9654; Use GPS as time source
-If a [GPS receiver](#gps-receiver) is connected, this selects whether GPS time is used for time synchronization.
+If a [GPS receiver](https://github.com/CircuitSetup/Time-Circuits-Display#gps-receiver) is connected, this selects whether GPS time is used for time synchronization.
 
 ### Night-mode
 #### &#9654; Destination time off in night mode
@@ -99,10 +99,10 @@ Selects whether the *present time* display is dimmed or switched of in night mod
 Selects whether the *last time departed* display is dimmed or switched of in night mode.
 
 #### &#9654; Scheduled night-mode
-Enables or disables schedules night mode, as configured by the following options. See [here](#night-mode)
+Enables or disables schedules night mode, as configured by the following options. See [here](https://github.com/CircuitSetup/Time-Circuits-Display#night-mode)
 
 #### &#9654; Schedule
-Selects a schedule for night-mode. See [here](#night-mode)
+Selects a schedule for night-mode. See [here](https://github.com/CircuitSetup/Time-Circuits-Display#night-mode)
 
 #### &#9654; Daily night-mode start hour
 If "Daily" is chosen in the "Schedule"-drop-down, enter night-mode start hour here.
@@ -111,15 +111,15 @@ If "Daily" is chosen in the "Schedule"-drop-down, enter night-mode start hour he
 If "Daily" is chosen in the "Schedule"-drop-down, enter night-mode end hour here.
 
 #### &#9654; Use light sensor
-Select whether to use a light sensor's data to enable night-mode. See [here](#night-mode).
+Select whether to use a light sensor's data to enable night-mode. See [here](https://github.com/CircuitSetup/Time-Circuits-Display#night-mode).
 
 #### &#9654; Light (lux) threshold
-If the light sensor reports a number of lux below or equal to this value, night-mode is activated. See [here](#night-mode).
+If the light sensor reports a number of lux below or equal to this value, night-mode is activated. See [here](https://github.com/CircuitSetup/Time-Circuits-Display#night-mode).
 
 ### Temperature/humidity sensor settings
 
 #### &#9654; Use temperature sensor
-Select whether to use a temperature/humidity sensor. The sensor data is used for room condition mode, and the temperature is optionally displayed on a connected Speedo display. See [here](#room-condition-mode-temperaturehumidity-sensor)
+Select whether to use a temperature/humidity sensor. The sensor data is used for room condition mode, and the temperature is optionally displayed on a connected Speedo display. See [here](https://github.com/CircuitSetup/Time-Circuits-Display#room-condition-mode-temperaturehumidity-sensor)
 
 #### &#9654; Display in °Celsius
 Selects between Fahrenheit and Celsius for temperature display.
@@ -130,12 +130,12 @@ This offset, which can range from -3.0 to 3.0, is added to the sensor measuremen
 ### Speedometer settings
 
 #### &#9654; Use speedometer display
-Check this if you have an external speedo display connected and want to use it. See [here](#speedometer)
+Check this if you have an external speedo display connected and want to use it. See [here](https://github.com/CircuitSetup/Time-Circuits-Display#speedometer)
 
 #### &#9654; Display type
 Type of speedo display. Several types are supported, mostly Adafruit or Seeed/Grove LED segment displays. For 4-digit-displays there are options to display speed left- or right-aligned. Two special options for Adafruit 828 and 1911 are at the end of the list; use these if you connect only one 2-digit-tube to the respective i2c backpack.
 
-See [here](#speedometer).
+See [here](https://github.com/CircuitSetup/Time-Circuits-Display#speedometer).
 
 #### &#9654; Speedo brightness
 Brightness of speedo display when displaying speed.
@@ -144,7 +144,7 @@ Brightness of speedo display when displaying speed.
 Since the DMC-12 wasn't the world's fastest car, it's acceleration figures might soon cause boredom if played in real-time as part of the time travel sequence with a speedo display. This factor speeds up the acceleration. 2.0 means twice as fast as the real car.
 
 #### &#9654; Display GPS speed
-If a GPS receiver is connected, this selects whether to display GPS speed on the speedo display. This only makes sense if the Time Circuits are mounted in a car. See [here](#gps-receiver)
+If a GPS receiver is connected, this selects whether to display GPS speed on the speedo display. This only makes sense if the Time Circuits are mounted in a car. See [here](https://github.com/CircuitSetup/Time-Circuits-Display#gps-receiver)
 
 #### &#9654; Display temperature
 Selects whether temperature as received from a suitable sensor is displayed on the speedo display, when it is idle (ie no time travel is in progress).
@@ -169,7 +169,7 @@ For externally triggered time travels, this selects if the entire sequence (incl
 ### Settings for other peripherals
 
 #### &#9654; Use compatible external props
-This selects whether a GPIO pin is activated upon a time-travel in order to control external props. See [here](#controlling-other-props)
+This selects whether a GPIO pin is activated upon a time-travel in order to control external props. See [here](https://github.com/CircuitSetup/Time-Circuits-Display)
 
 #### &#9654; Play time travel sounds
 If other props are connected, they might bring their own time travel sound effects. In this case, you can uncheck this to disable the Time Circuit's own time travel sounds. Note that this only covers sounds played during time travel, not other sound effects.
@@ -177,10 +177,10 @@ If other props are connected, they might bring their own time travel sound effec
 ### Home Assistant / MQTT settings
 
 #### &#9654; Use Home Assistant (MQTT 3.1.1)
-If checked, the TCD will connect to the broker (if configured) and send and receive messages via [MQTT](#home-assistant--mqtt)
+If checked, the TCD will connect to the broker (if configured) and send and receive messages via [MQTT](https://github.com/CircuitSetup/Time-Circuits-Display#home-assistant--mqtt)
 
 #### &#9654; Broker IP[:port] or domain[:port]
-The broker server address. Can be a domain (eg. "myhome.me") or an IP address (eg "192.168.1.5"). The default port is 1883. If different port is to be used, it can be specified after the domain/IP and a colon ":", for example: "192.168.1.5:1884". Specifiying the IP address is preferred over a domain since the DNS call adds to the network overhead. Note that ".local" (MDNS) domains are not supported.
+The broker server address. Can be a domain (eg. "myhome.me") or an IP address (eg "192.168.1.5"). The default port is 1883. If different port is to be used, it can be specified after the domain/IP and a colon ":", for example: "192.168.1.5:1884". Specifying the IP address is preferred over a domain since the DNS call adds to the network overhead. Note that ".local" (MDNS) domains are not supported.
 
 #### &#9654; User[:Password]
 The username (and optionally the password) to be used when connecting to the broker. Can be left empty if the broker accepts anonymous logins.
@@ -196,7 +196,7 @@ When checked, songs are shuffled when the device is booted. When unchecked, song
 ### Other settings
 
 #### &#9654; Save alarm/volume settings on SD
-If this is checked, alarm and volume settings are stored on the SD card. This helps to minimize write operations to the internal flash memory and to prolong the lifetime of your clock. See [Flash Wear](#flash-wear).
+If this is checked, alarm and volume settings are stored on the SD card. This helps to minimize write operations to the internal flash memory and to prolong the lifetime of your clock. See [Flash Wear](https://github.com/CircuitSetup/Time-Circuits-Display#flash-wear).
 
 #### &#9654; 4MHz SD clock speed
 By default, the clock speed for SD card access is set to 16MHz. If you experience problems with your SD card, such as sound cut-offs or the card being inaccessible, try setting the clock speed to 4MHz by checking this option. (General note: Not all SD cards work with the device. If the SD card is inaccessible with both clock speed settings, try another SD card brand. For instance, I had no luck with a Sandisk Ultra 32GB.)
