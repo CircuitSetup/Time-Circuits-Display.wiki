@@ -1,7 +1,12 @@
-The TCD control board, housed in the keypad, can be used to control other props and turn the display on (fake power switch) via 2 pins - IO13 & IO14. 
-
 ### Fake Power Switch (IO13)
-This feature is used to turn on the TCD display immediately, such as when the TFC drive switch is turned on.
+You probably noticed that the device takes longer to boot than would be required to re-create the movie experience where Doc turns the knob and the Time Circuits immediately turn on. As a remedy, the firmware supports a fake "power switch":
+
+If corresponding option is enabled in the Config Portal (Use fake power switch), the device will power-up, initialize everything, but stay quiet and dark. Only when the fake "power switch" is activated, the device will visually "power up". Likewise, you can also fake "power off" the device using this switch. Fake "off" disables the displays, all audio (except the alarm) and the keypad. Just like in the movie.
+
+On Control Boards V1.3 and later, there is a dedicated header labeled "Fake PWR" to connect the switch to. The pins to be shortened by the switch are labeled "GND" and "PWR Trigger".
+
+On earlier Control Boards (1.2 and below), the switch needs to short the pins labeled "IO13" and "GND" as shown here:
+
 ![](https://user-images.githubusercontent.com/76924199/194283241-3bee5fef-f51a-4b1a-a158-ed92292bcf32.jpg)
 1. On the back of the keypad is a space for IO13 - If your control board does not have one already, solder on a 3 pin header (2.54mm spacing), or 2 wires to **IO13 and GND**. For boards with headers, you will need wire with a JST-XH connector.
 1. Install a switch between **IO13 and GND** so that switching it on connects the 2 pins
