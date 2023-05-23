@@ -16,10 +16,14 @@ On earlier Control Boards (1.2 and below), the switch needs to short the pins la
 1. Provide power to the TCD via the green connector on the back of the keypad (up to 20V) or via the micro-USB port - you should see the white light on the keypad flash when first applying power
 1. Turning on the switch will turn on the TCD display immediately - Turning it off will turn off the display, complete with sound effect
 
-### External Time Travel Trigger (IO14)
-This feature (ETTO) can be used to trigger an external prop to go into time travel mode, such as a Flux Capacitor or SID. The prop must have an input, or spare GPIO that can be programmed, that triggers the time travel sequence by being pulled to high at the beginning of time travel, then to low at the "Reentry phase". See the diagram below.
+Note that the switch actually needs to be a switch with a maintained contact; the pins need to remain connected for as long as the device is fake-switched-on.
+
+### Controlling Other Props
+This feature can be used to trigger an external prop to go into time travel mode, such as a Flux Capacitor or SID. The prop must have an input, or spare GPIO that can be programmed, that triggers the time travel sequence by being pulled to high at the beginning of time travel, then to low at the "Reentry phase". See the diagram below.
+
+On versions 1.3 of the control board and above, the pin for the external time travel trigger is labeled "TT OUT"
 ```
-|<---------- speedo accleration ---------->|                         |<-speedo de-acceleration->|
+|<---------- speedo acceleration ---------->|                         |<-speedo de-acceleration->|
 0....10....20....................xx....87..88------------------------88...87....................0
                                            |<--Actual Time Travel -->|
                                            |  (Display disruption)   |
@@ -31,9 +35,11 @@ This feature (ETTO) can be used to trigger an external prop to go into time trav
              |                                                       |
      IO14: LOW->HIGH                                           IO14: HIGH->LOW
  ```
-_ETTO lead (ETTO_LEAD_TIME) defaults to 5000ms in the firmware. This allows for the TCD sound effects to play, if enabled, and for lights to "ramp up" on the Flux Capacitor and SID_
+"ETTO lead", ie the lead time between IO14 going high and the actual start of a time travel is defined as 5000ms (ETTO_LEAD_TIME). In this window of time, the prop can play its pre-time-travel (warm-up/acceleration/etc) sequence. The sequence inside the time "tunnel" follows after that lead time, and when IO14 goes LOW, the re-entry into the destination time takes place.
+
+If external gear is connected to IO14 and you want to use this control feature, check **Use compatible external props** in the Config Portal.
 
 Here is how to hook things up:
-1. On the back of the keypad is a space for IO14 - If your control board does not have one already, solder on a 3 pin header (2.54mm spacing), or 2 wires to **IO14 and GND**. For boards with headers, you will need wire with a JST-XH connector.
+1. On the back of the keypad is a space for IO14 (TT OUT on v1.3+) - If your control board does not have one already, solder on a 3 pin header (2.54mm spacing), or 2 wires to **IO14 and GND**. 
 1. Make sure that the prop that you wanting to trigger is using 3.3V logic (when a IO pin is high, it is 3.3V, NOT 5V). If not, you may need to use a small relay to control when IO14 is high.
 1. Run wires for IO14 and GND to an input on your other prop.
