@@ -272,8 +272,6 @@ On the TCD control board, there are currently three i2c bus breakouts, one of wh
 
 Important: The TCD control board delivers and drives the i2c bus on 5V. Most sensors/GPS receivers operate on 3.3V. Therefore, you cannot connect the sensor chips directly to the TCD control board without a level-shifter. This goes for the power supply as well as the i2c bus signals (SDA, SCL).
 
-I am no electronics expert and therefore only used readily available sensor breakout boards for testing and in my production pieces.
-
 On most sensor boards the pins are named as follows, and need to be connected to the corresponding pins on the control board:
 
 <table>
